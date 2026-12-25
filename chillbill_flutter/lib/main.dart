@@ -867,6 +867,12 @@ class _LoginState extends State<LoginPage> {
                           TextField(obscureText: true, decoration: const InputDecoration(hintText: 'Enter password', prefixIcon: Icon(Icons.key)), onChanged: (v) => pass = v, onSubmitted: (_) => login()),
                           const SizedBox(height: 16),
                           FilledButton(onPressed: login, child: const Text('Open dashboard')),
+                          const SizedBox(height: 12),
+                          Container(
+                            padding: const EdgeInsets.all(10),
+                            decoration: BoxDecoration(color: const Color(0xFFFFF8E1), border: Border.all(color: gold), borderRadius: BorderRadius.circular(8)),
+                            child: const Text('Demo login for judges\nUsername: admin\nPassword: demo2026', textAlign: TextAlign.center, style: TextStyle(fontWeight: FontWeight.w600, height: 1.5)),
+                          ),
                           TextButton(onPressed: () => Navigator.pop(context), child: const Text('Return to POS terminal')),
                         ]),
                       ),
