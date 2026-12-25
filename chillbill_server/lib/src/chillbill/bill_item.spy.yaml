@@ -1,0 +1,5 @@
+class: BillItem
+fields:
+  name: String
+  qty: int
+  price: int

@@ -1,0 +1,9 @@
+class: DashboardStats
+fields:
+  revenue: double
+  orders: int
+  today: double
+  lowStock: int
+  outOfStock: int
+  daily: Map<String, double>
+  top: Map<String, int>

@@ -1,0 +1,27 @@
+emailIdp:
+  - startOtpLogin:
+  - verifyOtpLoginCode:
+  - finishOtpLogin:
+  - finishOtpRegistration:
+  - login:
+  - startRegistration:
+  - verifyRegistrationCode:
+  - finishRegistration:
+  - startPasswordReset:
+  - verifyPasswordResetCode:
+  - finishPasswordReset:
+  - hasAccount:
+jwtRefresh:
+  - refreshAccessToken:
+bill:
+  - place:
+  - recent:
+  - setStatus:
+  - stats:
+menu:
+  - list:
+  - save:
+  - setActive:
+  - remove:
+greeting:
+  - hello:

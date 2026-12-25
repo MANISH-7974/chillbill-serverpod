@@ -1,0 +1,15 @@
+class: Dish
+table: dish
+fields:
+  name: String
+  category: String
+  icon: String
+  price: int
+  stock: int
+  lowAlert: int
+  active: bool
+  photo: String?
+indexes:
+  dish_name_idx:
+    fields: name
+    unique: true

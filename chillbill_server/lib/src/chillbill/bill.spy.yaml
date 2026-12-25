@@ -1,0 +1,16 @@
+class: Bill
+table: bill
+fields:
+  invoice: String
+  token: int
+  customer: String
+  tableRef: String
+  payment: String
+  subtotal: double
+  discount: double
+  gstPercent: int
+  tax: double
+  total: double
+  status: String
+  createdAt: DateTime
+  items: List<BillItem>
