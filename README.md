@@ -3,6 +3,7 @@
 A café POS app built with **Flutter** and a **Serverpod** backend, made for **Flutter Hackathon 2.0** (GDGoC MITS Gwalior × Flutter Gwalior, tech partner Serverpod).
 
 - **Live API (Serverpod Cloud):** https://chillbill-manish-26.api.serverpod.space
+- **Live app (web):** https://chillbill-manish-26.serverpod.space
 - **Author:** Manish Kushwah (individual entry)
 
 ## What it does
