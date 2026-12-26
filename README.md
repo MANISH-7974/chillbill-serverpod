@@ -4,6 +4,7 @@ A café POS app built with **Flutter** and a **Serverpod** backend, made for **F
 
 - **Live API (Serverpod Cloud):** https://chillbill-manish-26.api.serverpod.space
 - **Live app (web):** https://chillbill-manish-26.serverpod.space
+- **Demo video:** https://drive.google.com/file/d/1L-vQJPrg7JndvnATJxkZC81m4GHodENw/view?usp=sharing
 - **Author:** Manish Kushwah (individual entry)
 
 ## What it does
